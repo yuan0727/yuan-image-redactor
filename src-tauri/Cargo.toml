@@ -1,0 +1,18 @@
+[package]
+name = "yuan-image-redactor"
+version = "0.1.0"
+description = "A local multi-image redaction tool."
+authors = ["Yuan"]
+edition = "2021"
+
+[lib]
+name = "yuan_image_redactor_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
